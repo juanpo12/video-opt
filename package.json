@@ -1,19 +1,4 @@
 {
-  "name": "video-uploader",
-  "version": "1.0.0",
-  "type": "module",
-  "main": "upload.js",
-  "scripts": {
-    "start": "node upload.js",
-    "test:connection": "node test-connection.js",
-    "test": "echo \"Error: no test specified\" && exit 1"
-  },
-  "keywords": [],
-  "author": "",
-  "license": "ISC",
-  "description": "",
-  "dependencies": {
-    "@aws-sdk/client-s3": "^3.990.0",
-    "dotenv": "^17.3.1"
-  }
+  "name": "video-opt",
+  "version": "1.0.0"
 }
